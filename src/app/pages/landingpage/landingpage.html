@@ -1,0 +1,83 @@
+<div id="bg"
+     style="
+       min-height:100vh;
+       background: linear-gradient(135deg, #fffaf0 0%, #5a5238 50%, #f3e2a0 100%);
+     ">
+
+  @if(istrue){
+
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <div class="card border-0 shadow-lg p-4 text-center"
+           style="
+             max-width:420px;
+             width:100%;
+             border-radius:26px;
+             background:#ffffff;
+           ">
+
+        <h1 class="fw-bold mb-3" style="color:#2f2600;">
+          {{ userName.first }}
+        </h1>
+
+        <div class="mb-4">
+          <img id="img"
+               src="{{ image }}"
+               class="img-fluid rounded-4 shadow-sm"
+               style="max-height:220px;"
+               alt="">
+        </div>
+
+        <button class="btn btn-lg w-100 fw-bold shadow"
+                (click)="btnclick()"
+                style="
+                  background: linear-gradient(90deg, #c9a227, #f1dc8c);
+                  color:#2f2600;
+                  border-radius:50px;
+                  transition: transform 0.2s;
+                "
+                onmouseover="this.style.transform='scale(1.02)'"
+                onmouseout="this.style.transform='scale(1)'">
+          Next
+        </button>
+
+      </div>
+    </div>
+
+  }
+  @else {
+
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <div class="card border-0 shadow-lg p-4 text-center"
+           style="
+             max-width:420px;
+             width:100%;
+             border-radius:26px;
+             background:#ffffff;
+           ">
+
+        <div class="mb-4">
+          <img src="https://media.tenor.com/d7j5ll_sevAAAAAM/pointing-down-jeff-foxworthy.gif"
+               class="img-fluid rounded-4 shadow-sm"
+               style="max-height:200px;"
+               alt="">
+        </div>
+
+        <button class="btn btn-lg w-100 fw-bold shadow"
+                (click)="btnclick()"
+                style="
+                  background: linear-gradient(90deg, #c9a227, #f1dc8c);
+                  color:#2f2600;
+                  border-radius:50px;
+                  transition: transform 0.2s;
+                "
+                onmouseover="this.style.transform='scale(1.02)'"
+                onmouseout="this.style.transform='scale(1)'">
+          Click to Continue
+        </button>
+
+      </div>
+    </div>
+
+  }
+
+</div>
